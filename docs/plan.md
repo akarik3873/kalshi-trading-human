@@ -1,0 +1,11 @@
+- I want an array of cities that are currently being used 
+- I give you the weather for the cities everyday in the env 
+    - there will be a low and a high, which means I need seperate env per city avalailable on kalshi for weather trading prediciting the lowest temperature and the highest. I want both the high and low variables for each city to be next to each other
+- I want the number of yes contracts per city for high and low to be in the env (default 1)
+- I want the number of no contracts per city for high and low to be in the env (default 1)
+- I want my kalshi id and api key in the env
+- I want the buy cap (highest price to allow buying a contract to be in the env)
+- buy yes positions that are the weather I give you 
+- buy no positions of the weather two away 
+    - for example in predicting highest: if I say the highest weather is 56, and positions are 53 - 54, 55 - 56, and 57 - 58. I want you to buy no for the 53 - 54 because its more than two away but 57 is 1 away from 56 so dont buy the no on this. 
+    - apply this to lowest as well 

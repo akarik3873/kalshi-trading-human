@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(source venv/bin/activate)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
